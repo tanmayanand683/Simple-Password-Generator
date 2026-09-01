@@ -62,7 +62,7 @@ windows.geometry("300x300")
 windows.resizable(False,False)
 icon=PhotoImage(file="D:\\Main\\Work\\Programs\\Python\\Projects\\Password Generator\\icon.png")
 windows.iconphoto(True,icon)
-body_font=("Arial, 14")
+body_font=("Bahnschrift, 12")
 
 
 
@@ -132,7 +132,7 @@ result.pack()
 
 clipboard=Button(windows,
                  text="Copy",
-                 font="body_font",
+                 font=body_font,
                  command=copy,
                  state="disabled")
 clipboard.pack()
