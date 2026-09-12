@@ -10,7 +10,7 @@ def password_gen():
     password=""
     if sp_character_value.get()==1:
         for i in range(int(password_length_value.get())):
-            password+=random.choice((string.ascii_letters + string.digits)+"!@#$%&")
+            password+=random.choice((string.ascii_letters + string.digits) + "!@#$%&")
     else:
         for i in range(int(password_length_value.get())):
             password+=random.choice(string.ascii_letters + string.digits)
