@@ -47,7 +47,7 @@ Simple-Password-Generator/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Simple-Password-Generator.git
+git clone https://github.com/tanmayanand683/Simple-Password-Generator.git
 ```
 
 ### 2. Open the project folder
